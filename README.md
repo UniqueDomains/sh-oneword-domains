@@ -4,9 +4,9 @@
 
 1,000 real .sh one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [78,701 names on .sh](https://unique.domains/tld/sh); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [82,983 names on .sh](https://unique.domains/tld/sh); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-68,534 one-word .sh names are free to register today. Cheapest first year $31.05 at Spaceship, renewal $46.58 there. 61 .sh sales in the last 12 months, median $290.
+72,344 one-word .sh names are free to register today. Cheapest first year $31.05 at Spaceship, renewal $46.58 there. 61 .sh sales in the last 12 months, median $290.
 
 Live page: [unique.domains/tld/sh](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=top_tld_page)
 
@@ -42,16 +42,16 @@ The first 20 rows of the file, in the file's order.
 | yourself.sh     | available | $39.99         | $47.99        | high           | low    | 8      |
 | typesetter.sh   | available | $34.98         | $76.98        | high           | low    | 10     |
 | glockenspiel.sh | available | $31.05         | $46.58        | high           | low    | 12     |
+| kiddy.sh        | available | $31.05         | $46.58        | high           | low    | 5      |
 | silverback.sh   | available | $31.05         | $46.58        | high           | medium | 10     |
 | utp.sh          | available | $31.05         | $46.58        | high           | low    | 3      |
 | savegame.sh     | available | $34.98         | $76.98        | high           | low    | 8      |
 | bodied.sh       | available | $31.05         | $46.58        | high           | low    | 6      |
+| flaunting.sh    | available | $32.10         | $48.15        | high           | low    | 9      |
 | summerset.sh    | available | $39.99         | $47.99        | high           | low    | 9      |
 | liquidness.sh   | available | $31.05         | $46.58        | high           | low    | 10     |
 | coma.sh         | available | $39.99         | $47.99        | high           | low    | 4      |
 | aftershow.sh    | available | $39.99         | $47.99        | high           | low    | 9      |
-| woodworks.sh    | available | $39.99         | $47.99        | high           | low    | 9      |
-| luta.sh         | available | $39.99         | $47.99        | high           | low    | 4      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 38,737 names in the live list today.
+- The files hold 1,000 rows of the 42,198 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
