@@ -1,18 +1,26 @@
-# Available .SH One-Word Domains
+# 77,760 Available One-Word .sh Domains
 
-**Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=top_home).
+77,760 one-word .sh names are free to register today. Cheapest first year $31.05 at Spaceship, renewal $46.58 there. 61 .sh sales in the last 12 months, median $290.
 
-1,000 real .sh one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
+This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-Each word exists once on each ending. Unique.domains tracks [87,102 names on .sh](https://unique.domains/tld/sh); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+**[See all 77,760 names at unique.domains/tld/sh](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/sh-oneword-domains/stargazers)
 
-76,069 one-word .sh names are free to register today. Cheapest first year $31.05 at Spaceship, renewal $46.58 there. 61 .sh sales in the last 12 months, median $290.
+**How many one-word .sh domains are still available?**
 
-Live page: [unique.domains/tld/sh](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=top_tld_page)
+77,760 of the 88,883 .sh names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
-<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
+**How much does a .sh domain cost?**
+
+Spaceship is the cheapest first year today at $31.05, and renews at $46.58.
+
+**What do .sh domains sell for?**
+
+61 .sh sales in the last 12 months, median $290.
 
 ## Download
+
+<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
 
 - [sh.csv](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.csv), 1,000 rows
 - [sh.json](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.json), 1,000 rows
@@ -24,34 +32,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/sh-oneword-dom
 print(df.head())
 ```
 
-Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domains-by-ending"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain          | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| --------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| somersaults.sh  | available | $32.10         | $48.15        | medium         | low    | 11     |
-| fasting.sh      | available | $32.10         | $48.15        | high           | low    | 7      |
-| fourteener.sh   | available | $39.99         | $47.99        | high           | low    | 10     |
-| upregulate.sh   | available | $31.05         | $46.58        | high           | low    | 10     |
-| morphing.sh     | available | $39.99         | $47.99        | high           | low    | 8      |
-| topography.sh   | available | $31.05         | $46.58        | high           | low    | 10     |
-| bechill.sh      | available | $31.05         | $46.58        | high           | low    | 7      |
-| fido.sh         | available | $31.05         | $46.58        | high           | low    | 4      |
-| yourself.sh     | available | $39.99         | $47.99        | high           | low    | 8      |
-| typesetter.sh   | available | $34.98         | $76.98        | high           | low    | 10     |
-| glockenspiel.sh | available | $31.05         | $46.58        | high           | low    | 12     |
-| kiddy.sh        | available | $31.05         | $46.58        | high           | low    | 5      |
-| silverback.sh   | available | $31.05         | $46.58        | high           | medium | 10     |
-| utp.sh          | available | $31.05         | $46.58        | high           | low    | 3      |
-| savegame.sh     | available | $34.98         | $76.98        | high           | low    | 8      |
-| bodied.sh       | available | $31.05         | $46.58        | high           | low    | 6      |
-| flaunting.sh    | available | $32.10         | $48.15        | high           | low    | 9      |
-| summerset.sh    | available | $39.99         | $47.99        | high           | low    | 9      |
-| liquidness.sh   | available | $31.05         | $46.58        | high           | low    | 10     |
-| coma.sh         | available | $39.99         | $47.99        | high           | low    | 4      |
+| domain          | status    | purchase_price | renewal_price | demand | length |
+| --------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abietic.sh      | available | $39.99         | $47.99        | low    | 7      |
+| abilities.sh    | available | $34.98         | $76.98        | low    | 9      |
+| absorbed.sh     | available | $39.99         | $47.99        | low    | 8      |
+| accompanying.sh | available | $39.99         | $47.99        | low    | 12     |
+| accountants.sh  | available | $39.99         | $47.99        | low    | 11     |
+| accounted.sh    | available | $31.05         | $46.58        | low    | 9      |
+| acetylate.sh    | available | $34.98         | $76.98        | low    | 9      |
+| acir.sh         | available | $39.99         | $47.99        | low    | 4      |
+| acoustics.sh    | available | $39.99         | $47.99        | low    | 9      |
+| acquisition.sh  | available | $39.99         | $47.99        | low    | 11     |
+| activist.sh     | available | $39.99         | $47.99        | low    | 8      |
+| adjudge.sh      | available | $31.05         | $46.58        | low    | 7      |
+| admiralty.sh    | available | $39.99         | $47.99        | low    | 9      |
+| admirer.sh      | available | $39.99         | $47.99        | low    | 7      |
+| admirize.sh     | available | $39.99         | $47.99        | low    | 8      |
+| advisable.sh    | available | $34.98         | $76.98        | low    | 9      |
+| aeroplanes.sh   | available | $39.99         | $47.99        | low    | 10     |
+| aftershow.sh    | available | $39.99         | $47.99        | low    | 9      |
+| agamic.sh       | available | $39.99         | $47.99        | low    | 6      |
+| ages.sh         | available | $34.98         | $76.98        | medium | 4      |
 
 ## What is in the data
 
@@ -70,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 44,022 names in the live list today.
+- The files hold 1,000 rows of the 47,460 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
