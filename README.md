@@ -1,14 +1,14 @@
-# 77,760 Available One-Word .sh Domains
+# 81,192 Available One-Word .sh Domains
 
-77,760 one-word .sh names are free to register today. Cheapest first year $31.05 at Spaceship, renewal $46.58 there. 61 .sh sales in the last 12 months, median $290.
+81,192 one-word .sh names are free to register today. Cheapest first year $31.05 at Spaceship, renewal $46.58 there. 59 .sh sales in the last 12 months, median $305.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 77,760 names at unique.domains/tld/sh](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/sh-oneword-domains/stargazers)
+**[See all 81,192 names at unique.domains/tld/sh](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.json) • [.com list (5,194 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (44,891 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/sh-oneword-domains/stargazers)
 
 **How many one-word .sh domains are still available?**
 
-77,760 of the 88,883 .sh names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+81,192 of the 92,429 .sh names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .sh domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $31.05, and renews at $46.58.
 
 **What do .sh domains sell for?**
 
-61 .sh sales in the last 12 months, median $290.
+59 .sh sales in the last 12 months, median $305.
 
 ## Download
 
@@ -41,18 +41,15 @@ The first 20 names of the file in alphabetical order.
 | domain          | status    | purchase_price | renewal_price | demand | length |
 | --------------- | --------- | -------------- | ------------- | ------ | ------ |
 | abietic.sh      | available | $39.99         | $47.99        | low    | 7      |
-| abilities.sh    | available | $34.98         | $76.98        | low    | 9      |
 | absorbed.sh     | available | $39.99         | $47.99        | low    | 8      |
 | accompanying.sh | available | $39.99         | $47.99        | low    | 12     |
 | accountants.sh  | available | $39.99         | $47.99        | low    | 11     |
 | accounted.sh    | available | $31.05         | $46.58        | low    | 9      |
 | acetylate.sh    | available | $34.98         | $76.98        | low    | 9      |
 | acir.sh         | available | $39.99         | $47.99        | low    | 4      |
-| acoustics.sh    | available | $39.99         | $47.99        | low    | 9      |
 | acquisition.sh  | available | $39.99         | $47.99        | low    | 11     |
 | activist.sh     | available | $39.99         | $47.99        | low    | 8      |
 | adjudge.sh      | available | $31.05         | $46.58        | low    | 7      |
-| admiralty.sh    | available | $39.99         | $47.99        | low    | 9      |
 | admirer.sh      | available | $39.99         | $47.99        | low    | 7      |
 | admirize.sh     | available | $39.99         | $47.99        | low    | 8      |
 | advisable.sh    | available | $34.98         | $76.98        | low    | 9      |
@@ -60,6 +57,9 @@ The first 20 names of the file in alphabetical order.
 | aftershow.sh    | available | $39.99         | $47.99        | low    | 9      |
 | agamic.sh       | available | $39.99         | $47.99        | low    | 6      |
 | ages.sh         | available | $34.98         | $76.98        | medium | 4      |
+| agri.sh         | available | $39.99         | $47.99        | low    | 4      |
+| aides.sh        | available | $34.98         | $76.98        | low    | 5      |
+| aipac.sh        | available | $39.99         | $47.99        | low    | 5      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 47,460 names in the live list today.
+- The files hold 1,000 rows of the 52,062 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
@@ -118,6 +118,7 @@ One-word domains by ending:
 - [.nl](https://github.com/UniqueDomains/nl-oneword-domains), [page](https://unique.domains/tld/nl?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=related_tld_page)
 - [.now](https://github.com/UniqueDomains/now-oneword-domains), [page](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=related_tld_page)
 - [.org](https://github.com/UniqueDomains/org-oneword-domains), [page](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=related_tld_page)
+- [.si](https://github.com/UniqueDomains/si-oneword-domains), [page](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=related_tld_page)
 - [.to](https://github.com/UniqueDomains/to-oneword-domains), [page](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=related_tld_page)
 - [.tv](https://github.com/UniqueDomains/tv-oneword-domains), [page](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=related_tld_page)
 - [.uk](https://github.com/UniqueDomains/uk-oneword-domains), [page](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=related_tld_page)
