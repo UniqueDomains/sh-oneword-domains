@@ -1,14 +1,14 @@
-# 114,412 Available One-Word .sh Domains
+# 117,618 Available One-Word .sh Domains
 
-114,412 one-word .sh names are free to register today. Cheapest first year $31.05 at Spaceship, renewal $46.58 there. 59 .sh sales in the last 12 months, median $305.
+117,618 one-word .sh names are free to register today. Cheapest first year $31.05 at Spaceship, renewal $46.58 there. 59 .sh sales in the last 12 months, median $305.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 114,412 names at unique.domains/tld/sh](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.json) • [.com list (10,858 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (67,897 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,825)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/sh-oneword-domains/stargazers)
+**[See all 117,618 names at unique.domains/tld/sh](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.json) • [.com list (11,975 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (70,407 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,825)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/sh-oneword-domains/stargazers)
 
 **How many one-word .sh domains are still available?**
 
-114,412 of the 126,442 .sh names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+117,618 of the 129,708 .sh names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .sh domain cost?**
 
@@ -45,7 +45,7 @@ The first 20 names of the file in alphabetical order.
 | acetylate.sh    | available | $34.98         | $76.98        | low    | 9      |
 | acir.sh         | available | $39.99         | $47.99        | low    | 4      |
 | acquiree.sh     | available | $39.99         | $47.99        | low    | 8      |
-| activist.sh     | available | $39.99         | $47.99        | low    | 8      |
+| activist.sh     | available | $31.05         | $46.58        | low    | 8      |
 | adducing.sh     | available | $31.05         | $46.58        | low    | 8      |
 | adelphic.sh     | available | $39.99         | $47.99        | low    | 8      |
 | adience.sh      | available | $45            | $45           | low    | 7      |
