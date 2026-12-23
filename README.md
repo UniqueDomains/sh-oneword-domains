@@ -1,14 +1,14 @@
-# 137,829 Available One-Word .sh Domains
+# 141,660 Available One-Word .sh Domains
 
-137,829 one-word .sh names are free to register today. Cheapest first year $31.05 at Spaceship, renewal $46.58 there. 57 .sh sales in the last 12 months, median $305.
+141,660 one-word .sh names are free to register today. Cheapest first year $31.05 at Spaceship, renewal $46.58 there. 57 .sh sales in the last 12 months, median $305.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 137,829 names at unique.domains/tld/sh](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.json) • [.com list (16,578 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (85,198 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,824)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/sh-oneword-domains/stargazers)
+**[See all 141,660 names at unique.domains/tld/sh](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.json) • [.com list (17,845 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (88,493 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,824)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/sh-oneword-domains/stargazers)
 
 **How many one-word .sh domains are still available?**
 
-137,829 of the 150,428 .sh names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+141,660 of the 154,366 .sh names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .sh domain cost?**
 
@@ -38,28 +38,28 @@ Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-
 
 The first 20 names of the file in alphabetical order.
 
-| domain         | status    | purchase_price | renewal_price | demand | length |
-| -------------- | --------- | -------------- | ------------- | ------ | ------ |
-| abhinaya.sh    | available | $31.05         | $46.58        | low    | 8      |
-| abietic.sh     | available | $39.99         | $47.99        | low    | 7      |
-| aboil.sh       | available | $31.05         | $46.58        | low    | 5      |
-| acetylate.sh   | available | $34.98         | $76.98        | low    | 9      |
-| acir.sh        | available | $39.99         | $47.99        | low    | 4      |
-| acquiree.sh    | available | $39.99         | $47.99        | low    | 8      |
-| acrobatism.sh  | available | $45            | $45           | low    | 10     |
-| activist.sh    | available | $31.05         | $46.58        | low    | 8      |
-| adducing.sh    | available | $31.05         | $46.58        | low    | 8      |
-| adelphic.sh    | available | $39.99         | $47.99        | low    | 8      |
-| adjudge.sh     | available | $31.05         | $46.58        | low    | 7      |
-| admirize.sh    | available | $39.99         | $47.99        | low    | 8      |
-| advisable.sh   | available | $34.98         | $76.98        | low    | 9      |
-| aerology.sh    | available | $31.05         | $46.58        | low    | 8      |
-| aeroplanes.sh  | available | $39.99         | $47.99        | low    | 10     |
-| afikomen.sh    | available | $39.99         | $47.99        | low    | 8      |
-| aftershow.sh   | available | $39.99         | $47.99        | low    | 9      |
-| agamic.sh      | available | $39.99         | $47.99        | low    | 6      |
-| ages.sh        | available | $34.98         | $76.98        | medium | 4      |
-| aggrandiser.sh | available | $39.99         | $47.99        | low    | 11     |
+| domain        | status    | purchase_price | renewal_price | demand | length |
+| ------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abhinaya.sh   | available | $31.05         | $46.58        | low    | 8      |
+| abietic.sh    | available | $39.99         | $47.99        | low    | 7      |
+| aboil.sh      | available | $31.05         | $46.58        | low    | 5      |
+| acetylate.sh  | available | $34.98         | $76.98        | low    | 9      |
+| acir.sh       | available | $39.99         | $47.99        | low    | 4      |
+| acquiree.sh   | available | $39.99         | $47.99        | low    | 8      |
+| acrobatism.sh | available | $45            | $45           | low    | 10     |
+| acromelia.sh  | available | $34.98         | $76.98        | low    | 9      |
+| activist.sh   | available | $31.05         | $46.58        | low    | 8      |
+| adducing.sh   | available | $31.05         | $46.58        | low    | 8      |
+| adelphic.sh   | available | $39.99         | $47.99        | low    | 8      |
+| adjudge.sh    | available | $31.05         | $46.58        | low    | 7      |
+| admirize.sh   | available | $39.99         | $47.99        | low    | 8      |
+| advisable.sh  | available | $34.98         | $76.98        | low    | 9      |
+| aerology.sh   | available | $31.05         | $46.58        | low    | 8      |
+| aeroplanes.sh | available | $39.99         | $47.99        | low    | 10     |
+| afikomen.sh   | available | $39.99         | $47.99        | low    | 8      |
+| aftershow.sh  | available | $39.99         | $47.99        | low    | 9      |
+| agamic.sh     | available | $39.99         | $47.99        | low    | 6      |
+| ages.sh       | available | $34.98         | $76.98        | medium | 4      |
 
 ## What is in the data
 
