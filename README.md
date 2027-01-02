@@ -1,14 +1,14 @@
-# 170,222 Available One-Word .sh Domains
+# 171,624 Available One-Word .sh Domains
 
-170,222 one-word .sh names are free to register today. Cheapest first year $31.05 at Spaceship, renewal $46.58 there. 55 .sh sales in the last 12 months, median $305.
+171,624 one-word .sh names are free to register today. Cheapest first year $31.05 at Spaceship, renewal $46.58 there. 54 .sh sales in the last 12 months, median $298.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 170,222 names at unique.domains/tld/sh](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.json) • [.com list (32,129 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (111,627 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,199)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/sh-oneword-domains/stargazers)
+**[See all 171,624 names at unique.domains/tld/sh](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_sh_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/sh-oneword-domains/raw/main/sh.json) • [.com list (32,630 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (112,837 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,199)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/sh-oneword-domains/stargazers)
 
 **How many one-word .sh domains are still available?**
 
-170,222 of the 183,683 .sh names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+171,624 of the 185,104 .sh names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .sh domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $31.05, and renews at $46.58.
 
 **What do .sh domains sell for?**
 
-55 .sh sales in the last 12 months, median $305.
+54 .sh sales in the last 12 months, median $298.
 
 ## Download
 
@@ -41,7 +41,6 @@ The first 20 names of the file in alphabetical order.
 | domain         | status    | purchase_price | renewal_price | demand | length |
 | -------------- | --------- | -------------- | ------------- | ------ | ------ |
 | abhinaya.sh    | available | $31.05         | $46.58        | low    | 8      |
-| abietic.sh     | available | $39.99         | $47.99        | low    | 7      |
 | aboil.sh       | available | $31.05         | $46.58        | low    | 5      |
 | acetylate.sh   | available | $34.98         | $76.98        | low    | 9      |
 | acquiree.sh    | available | $39.99         | $47.99        | low    | 8      |
@@ -59,6 +58,7 @@ The first 20 names of the file in alphabetical order.
 | agamic.sh      | available | $39.99         | $47.99        | low    | 6      |
 | ages.sh        | available | $34.98         | $76.98        | medium | 4      |
 | aggrandiser.sh | available | $39.99         | $47.99        | low    | 11     |
+| aieee.sh       | available | $31.05         | $46.58        | low    | 5      |
 | aiight.sh      | available | $31.05         | $46.58        | low    | 6      |
 
 ## What is in the data
